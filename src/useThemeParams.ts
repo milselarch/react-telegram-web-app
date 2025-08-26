@@ -7,6 +7,18 @@ import { useWebApp } from './core';
  */
 export interface ThemeParams {
   /**
+   * Header background color in the #RRGGBB format.
+   */
+  header_bg_color?: string;
+  /**
+   * Section header background color in the #RRGGBB format.
+   */
+  section_header_bg_color?: string;
+  /**
+   * Section background color in the #RRGGBB format.
+   */
+  section_bg_color?: string;
+  /**
    * Background color in the #RRGGBB format.
    */
   bg_color?: string;
@@ -14,6 +26,22 @@ export interface ThemeParams {
    * Main text color in the #RRGGBB format.
    */
   text_color?: string;
+  /**
+   * Section header text color in the #RRGGBB format.
+   */
+  section_header_text_color?: string;
+  /**
+   * Accent text color in the #RRGGBB format.
+   */
+  accent_text_color?: string;
+  /**
+   * Destruction text color in the #RRGGBB format.
+   */
+  destruction_text_color?: string;
+  /**
+   * Subtitle text color in the #RRGGBB format.
+   */
+  subtitle_text_color?: string;
   /**
    * Hint text color in the #RRGGBB format.
    */
@@ -34,6 +62,14 @@ export interface ThemeParams {
    * Secondary background color in the #RRGGBB format.
    */
   secondary_bg_color?: string;
+  /**
+   * Bottom bar background color in the #RRGGBB format.
+   */
+  bottom_bar_bg_color?: string;
+  /**
+   * Section separator color in the #RRGGBB format.
+   */
+  section_separator_color?: string;
 }
 
 /**
